@@ -1,0 +1,66 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Employee Manager</h1>
+
+    <!-- Form Card -->
+    <div class="card form-card">
+        <div class="form-left">
+            <div class="avatar"></div>
+            <button class="btn btn-secondary">Upload</button>
+        </div>
+
+        <div class="form-right">
+            <div class="form-grid">
+                <input type="text" placeholder="Full Name">
+                <input type="email" placeholder="Email">
+                <input type="text" placeholder="Position">
+                <input type="number" placeholder="Age">
+            </div>
+            <button class="btn btn-primary btn-save">Save Employee</button>
+        </div>
+    </div>
+
+    <!-- Table Card -->
+    <div class="card">
+        <table>
+            <thead>
+                <tr>
+                    <th>Photo</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Position</th>
+                    <th>Age</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><div class="table-avatar"></div></td>
+                    <td>John Doe</td>
+                    <td>john@gmail.com</td>
+                    <td>Developer</td>
+                    <td>24</td>
+                    <td>
+                        <button class="btn btn-edit">Edit</button>
+                        <button class="btn btn-delete">Delete</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+</body>
+</html>
